@@ -14,4 +14,4 @@ Documenting my journey here as I go from zero to job-ready.
 *(links will go here as I build them — starting Week 1)*
 
 ### 📫 Connect
-LinkedIn: [your link]
+LinkedIn: https://www.linkedin.com/in/mohammad-hasnain-8a6590358/
